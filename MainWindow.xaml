@@ -3,6 +3,12 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="Jegyvásárlás" Height="450" Width="800"
         WindowStartupLocation="CenterScreen">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="1,1" StartPoint="0,0">
+            <GradientStop Color="#FF373438" Offset="0.126"/>
+            <GradientStop Color="#FF041D4E" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
     <Grid>
         <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
     </Grid>
