@@ -1,0 +1,36 @@
+﻿<Page x:Class="JegyvasarlasIKTra.Views.VasarlasPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="VasarlasPage">
+
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="WelcomeText" Grid.Row="0" FontSize="18" FontWeight="Bold" Margin="0,0,0,16"/>
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,12">
+            <TextBlock Text="Induló állomás"/>
+            <ComboBox x:Name="InduloCombo"
+                      Height="30"
+                      DisplayMemberPath="Allomas"
+                      SelectedValuePath="Id"
+                      SelectionChanged="InduloCombo_SelectionChanged"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Margin="0,0,0,12">
+            <TextBlock Text="Érkező állomás"/>
+            <ComboBox x:Name="ErkezoCombo"
+                      Height="30"
+                      DisplayMemberPath="Allomas"
+                      SelectedValuePath="Id"/>
+        </StackPanel>
+
+        <Button Content="Tovább" Height="38" Click="Next_Click"/>
+    </Grid>
+</Page>
